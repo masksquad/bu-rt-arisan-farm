@@ -1,0 +1,1434 @@
+{
+ "voice": "andra-elevenlabs LOCKED to Sunpeb mp3 (113.24s) with HARD PAUSES at 13 meme cues (+16.60s inserted silence); total = paused VO 129.84s - 0.7 tail. Whisper tokens DP-aligned to script 2026-12-04, shifted by accumulated cue gaps.",
+ "speed": 1,
+ "total": 129.137,
+ "shots": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 7.63,
+   "words": [
+    {
+     "w": "Gimana",
+     "start": 0.0,
+     "end": 0.36
+    },
+    {
+     "w": "jadinya",
+     "start": 0.36,
+     "end": 0.82
+    },
+    {
+     "w": "kalo",
+     "start": 1.12,
+     "end": 1.36
+    },
+    {
+     "w": "presiden",
+     "start": 1.36,
+     "end": 1.82
+    },
+    {
+     "w": "dibunuh",
+     "start": 1.82,
+     "end": 2.5
+    },
+    {
+     "w": "pas",
+     "start": 2.5,
+     "end": 2.82
+    },
+    {
+     "w": "wakil",
+     "start": 2.82,
+     "end": 3.12
+    },
+    {
+     "w": "presidennya",
+     "start": 3.12,
+     "end": 3.76
+    },
+    {
+     "w": "baru",
+     "start": 3.76,
+     "end": 4.26
+    },
+    {
+     "w": "aja",
+     "start": 4.26,
+     "end": 4.56
+    },
+    {
+     "w": "mengundurkan",
+     "start": 4.56,
+     "end": 5.12
+    },
+    {
+     "w": "diri",
+     "start": 5.12,
+     "end": 5.56
+    },
+    {
+     "w": "dan",
+     "start": 5.56,
+     "end": 5.84
+    },
+    {
+     "w": "kursinya",
+     "start": 5.84,
+     "end": 6.26
+    },
+    {
+     "w": "masih",
+     "start": 6.26,
+     "end": 6.52
+    },
+    {
+     "w": "kosong",
+     "start": 6.52,
+     "end": 7.1
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": 8.13,
+   "end": 15.67,
+   "words": [
+    {
+     "w": "kedengerannya",
+     "start": 8.13,
+     "end": 8.69
+    },
+    {
+     "w": "negara",
+     "start": 8.69,
+     "end": 9.01
+    },
+    {
+     "w": "bakal",
+     "start": 9.01,
+     "end": 9.33
+    },
+    {
+     "w": "runtuh",
+     "start": 9.33,
+     "end": 9.75
+    },
+    {
+     "w": "kan",
+     "start": 9.75,
+     "end": 9.99
+    },
+    {
+     "w": "tapi",
+     "start": 10.59,
+     "end": 10.83
+    },
+    {
+     "w": "tenang",
+     "start": 10.83,
+     "end": 11.23
+    },
+    {
+     "w": "konstitusi",
+     "start": 11.63,
+     "end": 12.27
+    },
+    {
+     "w": "kita",
+     "start": 12.27,
+     "end": 12.59
+    },
+    {
+     "w": "udah",
+     "start": 12.59,
+     "end": 12.93
+    },
+    {
+     "w": "nyiapin",
+     "start": 12.93,
+     "end": 13.41
+    },
+    {
+     "w": "skenario",
+     "start": 13.41,
+     "end": 13.87
+    },
+    {
+     "w": "paling",
+     "start": 13.87,
+     "end": 14.43
+    },
+    {
+     "w": "absurd",
+     "start": 14.43,
+     "end": 14.81
+    },
+    {
+     "w": "yang",
+     "start": 14.81,
+     "end": 15.07
+    },
+    {
+     "w": "pernah",
+     "start": 15.07,
+     "end": 15.29
+    },
+    {
+     "w": "ada",
+     "start": 15.29,
+     "end": 15.67
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 16.13,
+   "end": 18.89,
+   "words": [
+    {
+     "w": "jadi",
+     "start": 16.13,
+     "end": 16.59
+    },
+    {
+     "w": "ceritanya",
+     "start": 16.59,
+     "end": 17.35
+    },
+    {
+     "w": "wapres",
+     "start": 17.35,
+     "end": 18.11
+    },
+    {
+     "w": "mundur",
+     "start": 18.11,
+     "end": 18.47
+    },
+    {
+     "w": "duluan",
+     "start": 18.47,
+     "end": 18.89
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "start": 18.89,
+   "end": 23.93,
+   "words": [
+    {
+     "w": "dan",
+     "start": 18.89,
+     "end": 19.37
+    },
+    {
+     "w": "sesuai",
+     "start": 19.37,
+     "end": 19.79
+    },
+    {
+     "w": "aturan",
+     "start": 19.79,
+     "end": 20.19
+    },
+    {
+     "w": "MPR",
+     "start": 20.61,
+     "end": 21.17
+    },
+    {
+     "w": "punya",
+     "start": 21.17,
+     "end": 21.41
+    },
+    {
+     "w": "waktu",
+     "start": 21.41,
+     "end": 21.71
+    },
+    {
+     "w": "enam",
+     "start": 21.71,
+     "end": 22.19
+    },
+    {
+     "w": "puluh",
+     "start": 21.71,
+     "end": 22.19
+    },
+    {
+     "w": "hari",
+     "start": 22.19,
+     "end": 22.67
+    },
+    {
+     "w": "buat",
+     "start": 22.67,
+     "end": 22.97
+    },
+    {
+     "w": "milih",
+     "start": 22.97,
+     "end": 23.33
+    },
+    {
+     "w": "penggantinya",
+     "start": 23.33,
+     "end": 23.93
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "start": 24.25,
+   "end": 30.62,
+   "words": [
+    {
+     "w": "dan",
+     "start": 24.25,
+     "end": 24.63
+    },
+    {
+     "w": "para",
+     "start": 24.63,
+     "end": 24.81
+    },
+    {
+     "w": "pejabat",
+     "start": 24.81,
+     "end": 25.17
+    },
+    {
+     "w": "kita",
+     "start": 25.17,
+     "end": 25.47
+    },
+    {
+     "w": "santai",
+     "start": 25.47,
+     "end": 26.23
+    },
+    {
+     "w": "banget",
+     "start": 26.23,
+     "end": 26.45
+    },
+    {
+     "w": "bilangnya",
+     "start": 26.45,
+     "end": 27.01
+    },
+    {
+     "w": "tenang",
+     "start": 27.01,
+     "end": 27.65
+    },
+    {
+     "w": "aja",
+     "start": 27.65,
+     "end": 27.97
+    },
+    {
+     "w": "masih",
+     "start": 28.29,
+     "end": 28.49
+    },
+    {
+     "w": "lama",
+     "start": 28.49,
+     "end": 28.89
+    },
+    {
+     "w": "santai",
+     "start": 29.41,
+     "end": 29.75
+    },
+    {
+     "w": "dulu",
+     "start": 29.75,
+     "end": 30.05
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "start": 32.26,
+   "end": 35.44,
+   "words": [
+    {
+     "w": "eh",
+     "start": 32.26,
+     "end": 32.48
+    },
+    {
+     "w": "belum",
+     "start": 32.84,
+     "end": 33.02
+    },
+    {
+     "w": "seminggu",
+     "start": 33.02,
+     "end": 33.76
+    },
+    {
+     "w": "presidennya",
+     "start": 34.04,
+     "end": 34.6
+    },
+    {
+     "w": "kena",
+     "start": 34.6,
+     "end": 34.76
+    },
+    {
+     "w": "musibah",
+     "start": 34.76,
+     "end": 35.44
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "start": 35.44,
+   "end": 39.28,
+   "words": [
+    {
+     "w": "dan",
+     "start": 35.44,
+     "end": 35.84
+    },
+    {
+     "w": "dua",
+     "start": 35.84,
+     "end": 36.16
+    },
+    {
+     "w": "kursi",
+     "start": 36.16,
+     "end": 36.56
+    },
+    {
+     "w": "paling",
+     "start": 36.56,
+     "end": 36.76
+    },
+    {
+     "w": "penting",
+     "start": 36.76,
+     "end": 37.16
+    },
+    {
+     "w": "di",
+     "start": 37.16,
+     "end": 37.28
+    },
+    {
+     "w": "negara",
+     "start": 37.28,
+     "end": 37.58
+    },
+    {
+     "w": "ini",
+     "start": 37.58,
+     "end": 37.8
+    },
+    {
+     "w": "kosong",
+     "start": 37.8,
+     "end": 38.4
+    },
+    {
+     "w": "di",
+     "start": 38.4,
+     "end": 38.54
+    },
+    {
+     "w": "waktu",
+     "start": 38.54,
+     "end": 38.7
+    },
+    {
+     "w": "yang",
+     "start": 38.7,
+     "end": 38.84
+    },
+    {
+     "w": "bersamaan",
+     "start": 38.84,
+     "end": 39.28
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "start": 39.6,
+   "end": 44.34,
+   "words": [
+    {
+     "w": "dan",
+     "start": 39.6,
+     "end": 40.12
+    },
+    {
+     "w": "disinilah",
+     "start": 40.5,
+     "end": 40.76
+    },
+    {
+     "w": "Pasal",
+     "start": 40.76,
+     "end": 41.26
+    },
+    {
+     "w": "Delapan",
+     "start": 41.26,
+     "end": 41.66
+    },
+    {
+     "w": "ayat",
+     "start": 41.66,
+     "end": 42.06
+    },
+    {
+     "w": "Tiga",
+     "start": 42.06,
+     "end": 42.38
+    },
+    {
+     "w": "UUD",
+     "start": 42.38,
+     "end": 43.04
+    },
+    {
+     "w": "Empat",
+     "start": 43.04,
+     "end": 43.5
+    },
+    {
+     "w": "Lima",
+     "start": 43.04,
+     "end": 43.5
+    },
+    {
+     "w": "bekerja",
+     "start": 43.5,
+     "end": 44.34
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "start": 44.74,
+   "end": 52.694,
+   "words": [
+    {
+     "w": "negara",
+     "start": 44.74,
+     "end": 45.14
+    },
+    {
+     "w": "ini",
+     "start": 45.14,
+     "end": 45.46
+    },
+    {
+     "w": "resmi",
+     "start": 45.46,
+     "end": 46.06
+    },
+    {
+     "w": "dipimpin",
+     "start": 46.06,
+     "end": 46.56
+    },
+    {
+     "w": "bukan",
+     "start": 46.56,
+     "end": 46.82
+    },
+    {
+     "w": "satu",
+     "start": 46.82,
+     "end": 47.24
+    },
+    {
+     "w": "orang",
+     "start": 47.24,
+     "end": 47.64
+    },
+    {
+     "w": "bukan",
+     "start": 47.86,
+     "end": 48.1
+    },
+    {
+     "w": "dua",
+     "start": 48.1,
+     "end": 48.44
+    },
+    {
+     "w": "orang",
+     "start": 48.44,
+     "end": 48.84
+    },
+    {
+     "w": "tapi",
+     "start": 49.1,
+     "end": 49.38
+    },
+    {
+     "w": "tiga",
+     "start": 49.38,
+     "end": 49.9
+    },
+    {
+     "w": "menteri",
+     "start": 49.9,
+     "end": 50.28
+    },
+    {
+     "w": "sekaligus",
+     "start": 50.28,
+     "end": 50.82
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "start": 53.014,
+   "end": 59.094,
+   "words": [
+    {
+     "w": "menteri",
+     "start": 53.014,
+     "end": 53.394
+    },
+    {
+     "w": "luar",
+     "start": 53.394,
+     "end": 53.574
+    },
+    {
+     "w": "negeri",
+     "start": 53.574,
+     "end": 53.974
+    },
+    {
+     "w": "menteri",
+     "start": 54.214,
+     "end": 54.514
+    },
+    {
+     "w": "dalam",
+     "start": 54.514,
+     "end": 54.674
+    },
+    {
+     "w": "negeri",
+     "start": 54.674,
+     "end": 55.114
+    },
+    {
+     "w": "sama",
+     "start": 55.114,
+     "end": 55.474
+    },
+    {
+     "w": "menteri",
+     "start": 55.474,
+     "end": 55.934
+    },
+    {
+     "w": "pertahanan",
+     "start": 55.934,
+     "end": 56.434
+    },
+    {
+     "w": "bareng-bareng",
+     "start": 56.434,
+     "end": 57.374
+    },
+    {
+     "w": "jadi",
+     "start": 57.374,
+     "end": 58.014
+    },
+    {
+     "w": "presiden",
+     "start": 58.274,
+     "end": 58.614
+    },
+    {
+     "w": "dadakan",
+     "start": 58.614,
+     "end": 59.094
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "start": 59.594,
+   "end": 62.344,
+   "words": [
+    {
+     "w": "dokumen",
+     "start": 59.594,
+     "end": 59.974
+    },
+    {
+     "w": "negara",
+     "start": 59.974,
+     "end": 60.434
+    },
+    {
+     "w": "ditandatangani",
+     "start": 60.434,
+     "end": 61.214
+    },
+    {
+     "w": "bertiga",
+     "start": 61.214,
+     "end": 61.774
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "start": 63.274,
+   "end": 66.154,
+   "words": [
+    {
+     "w": "rapat",
+     "start": 63.274,
+     "end": 63.614
+    },
+    {
+     "w": "kabinet",
+     "start": 63.614,
+     "end": 63.974
+    },
+    {
+     "w": "rebutan",
+     "start": 63.974,
+     "end": 64.634
+    },
+    {
+     "w": "siapa",
+     "start": 64.634,
+     "end": 64.974
+    },
+    {
+     "w": "yang",
+     "start": 64.974,
+     "end": 65.114
+    },
+    {
+     "w": "duduk",
+     "start": 65.114,
+     "end": 65.354
+    },
+    {
+     "w": "di",
+     "start": 65.354,
+     "end": 65.494
+    },
+    {
+     "w": "kursi",
+     "start": 65.494,
+     "end": 65.734
+    },
+    {
+     "w": "tengah",
+     "start": 65.734,
+     "end": 66.154
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "start": 66.154,
+   "end": 72.644,
+   "words": [
+    {
+     "w": "dan",
+     "start": 66.154,
+     "end": 66.394
+    },
+    {
+     "w": "tamu",
+     "start": 66.394,
+     "end": 66.734
+    },
+    {
+     "w": "negara",
+     "start": 66.734,
+     "end": 67.054
+    },
+    {
+     "w": "lain",
+     "start": 67.054,
+     "end": 67.314
+    },
+    {
+     "w": "bingung",
+     "start": 67.314,
+     "end": 67.794
+    },
+    {
+     "w": "mau",
+     "start": 67.794,
+     "end": 68.074
+    },
+    {
+     "w": "salaman",
+     "start": 68.074,
+     "end": 68.434
+    },
+    {
+     "w": "sama",
+     "start": 68.434,
+     "end": 68.634
+    },
+    {
+     "w": "yang",
+     "start": 68.634,
+     "end": 68.794
+    },
+    {
+     "w": "mana",
+     "start": 68.794,
+     "end": 68.954
+    },
+    {
+     "w": "dulu",
+     "start": 68.954,
+     "end": 69.294
+    },
+    {
+     "w": "soalnya",
+     "start": 69.674,
+     "end": 70.194
+    },
+    {
+     "w": "tiga-tiganya",
+     "start": 70.354,
+     "end": 70.974
+    },
+    {
+     "w": "ngerasa",
+     "start": 70.974,
+     "end": 71.274
+    },
+    {
+     "w": "paling",
+     "start": 71.274,
+     "end": 71.534
+    },
+    {
+     "w": "presiden",
+     "start": 71.534,
+     "end": 72.074
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "start": 73.224,
+   "end": 80.024,
+   "words": [
+    {
+     "w": "tapi",
+     "start": 73.224,
+     "end": 73.704
+    },
+    {
+     "w": "kekuasaan",
+     "start": 73.704,
+     "end": 74.424
+    },
+    {
+     "w": "trio",
+     "start": 74.424,
+     "end": 74.624
+    },
+    {
+     "w": "ini",
+     "start": 74.624,
+     "end": 74.964
+    },
+    {
+     "w": "cuma",
+     "start": 74.964,
+     "end": 75.224
+    },
+    {
+     "w": "bertahan",
+     "start": 75.224,
+     "end": 75.664
+    },
+    {
+     "w": "maksimal",
+     "start": 75.664,
+     "end": 76.264
+    },
+    {
+     "w": "tiga",
+     "start": 76.264,
+     "end": 76.684
+    },
+    {
+     "w": "puluh",
+     "start": 76.264,
+     "end": 76.684
+    },
+    {
+     "w": "hari",
+     "start": 76.684,
+     "end": 77.244
+    },
+    {
+     "w": "karena",
+     "start": 77.504,
+     "end": 77.844
+    },
+    {
+     "w": "MPR",
+     "start": 77.844,
+     "end": 78.504
+    },
+    {
+     "w": "wajib",
+     "start": 78.504,
+     "end": 79.044
+    },
+    {
+     "w": "milih",
+     "start": 79.044,
+     "end": 79.284
+    },
+    {
+     "w": "presiden",
+     "start": 79.284,
+     "end": 79.704
+    },
+    {
+     "w": "baru",
+     "start": 79.704,
+     "end": 80.024
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "start": 80.024,
+   "end": 90.341,
+   "words": [
+    {
+     "w": "dari",
+     "start": 80.024,
+     "end": 80.404
+    },
+    {
+     "w": "dua",
+     "start": 80.404,
+     "end": 80.744
+    },
+    {
+     "w": "pasangan",
+     "start": 80.744,
+     "end": 81.124
+    },
+    {
+     "w": "calon",
+     "start": 81.124,
+     "end": 81.504
+    },
+    {
+     "w": "pemilu",
+     "start": 81.504,
+     "end": 81.924
+    },
+    {
+     "w": "sebelumnya",
+     "start": 81.924,
+     "end": 82.464
+    },
+    {
+     "w": "dan",
+     "start": 82.864,
+     "end": 83.124
+    },
+    {
+     "w": "coba",
+     "start": 83.124,
+     "end": 83.464
+    },
+    {
+     "w": "tebak",
+     "start": 83.464,
+     "end": 83.724
+    },
+    {
+     "w": "siapa",
+     "start": 84.124,
+     "end": 84.464
+    },
+    {
+     "w": "dua",
+     "start": 84.464,
+     "end": 84.644
+    },
+    {
+     "w": "pasangan",
+     "start": 84.644,
+     "end": 84.984
+    },
+    {
+     "w": "itu",
+     "start": 84.984,
+     "end": 85.284
+    },
+    {
+     "w": "yang",
+     "start": 85.804,
+     "end": 85.964
+    },
+    {
+     "w": "menang",
+     "start": 85.964,
+     "end": 86.244
+    },
+    {
+     "w": "kemarin",
+     "start": 86.244,
+     "end": 86.824
+    },
+    {
+     "w": "sama",
+     "start": 86.824,
+     "end": 87.164
+    },
+    {
+     "w": "yang",
+     "start": 87.164,
+     "end": 87.424
+    },
+    {
+     "w": "kalah",
+     "start": 87.424,
+     "end": 87.824
+    },
+    {
+     "w": "kemarin",
+     "start": 87.824,
+     "end": 88.264
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "start": 90.341,
+   "end": 94.881,
+   "words": [
+    {
+     "w": "jadi",
+     "start": 90.341,
+     "end": 91.061
+    },
+    {
+     "w": "partai",
+     "start": 91.381,
+     "end": 91.781
+    },
+    {
+     "w": "yang",
+     "start": 91.781,
+     "end": 91.921
+    },
+    {
+     "w": "udah",
+     "start": 91.921,
+     "end": 92.121
+    },
+    {
+     "w": "kalah",
+     "start": 92.121,
+     "end": 92.421
+    },
+    {
+     "w": "pemilu",
+     "start": 92.421,
+     "end": 92.881
+    },
+    {
+     "w": "tiba-tiba",
+     "start": 92.881,
+     "end": 93.301
+    },
+    {
+     "w": "hidup",
+     "start": 93.301,
+     "end": 93.581
+    },
+    {
+     "w": "lagi",
+     "start": 93.581,
+     "end": 93.921
+    },
+    {
+     "w": "peluangnya",
+     "start": 94.281,
+     "end": 94.881
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "start": 94.881,
+   "end": 99.695,
+   "words": [
+    {
+     "w": "koalisi",
+     "start": 94.881,
+     "end": 95.321
+    },
+    {
+     "w": "yang",
+     "start": 95.321,
+     "end": 95.481
+    },
+    {
+     "w": "kemarin",
+     "start": 95.481,
+     "end": 95.821
+    },
+    {
+     "w": "bubar",
+     "start": 95.821,
+     "end": 96.261
+    },
+    {
+     "w": "semalam",
+     "start": 96.261,
+     "end": 96.721
+    },
+    {
+     "w": "langsung",
+     "start": 96.721,
+     "end": 97.421
+    },
+    {
+     "w": "balikan",
+     "start": 97.421,
+     "end": 97.821
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "start": 100.075,
+   "end": 103.175,
+   "words": [
+    {
+     "w": "baliho",
+     "start": 100.075,
+     "end": 100.555
+    },
+    {
+     "w": "yang",
+     "start": 100.555,
+     "end": 100.675
+    },
+    {
+     "w": "udah",
+     "start": 100.675,
+     "end": 100.855
+    },
+    {
+     "w": "dicopot",
+     "start": 100.855,
+     "end": 101.395
+    },
+    {
+     "w": "dipasang",
+     "start": 101.395,
+     "end": 101.875
+    },
+    {
+     "w": "lagi",
+     "start": 101.875,
+     "end": 102.175
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "start": 103.495,
+   "end": 110.385,
+   "words": [
+    {
+     "w": "dan",
+     "start": 103.495,
+     "end": 103.735
+    },
+    {
+     "w": "rakyat",
+     "start": 103.735,
+     "end": 104.215
+    },
+    {
+     "w": "cuma",
+     "start": 104.215,
+     "end": 104.435
+    },
+    {
+     "w": "bisa",
+     "start": 104.435,
+     "end": 104.635
+    },
+    {
+     "w": "nonton",
+     "start": 104.635,
+     "end": 105.035
+    },
+    {
+     "w": "sambil",
+     "start": 105.035,
+     "end": 105.395
+    },
+    {
+     "w": "mikir",
+     "start": 105.395,
+     "end": 105.795
+    },
+    {
+     "w": "lah",
+     "start": 106.235,
+     "end": 106.455
+    },
+    {
+     "w": "kemarin",
+     "start": 106.455,
+     "end": 107.075
+    },
+    {
+     "w": "gw",
+     "start": 107.075,
+     "end": 107.195
+    },
+    {
+     "w": "nyoblos",
+     "start": 107.195,
+     "end": 107.515
+    },
+    {
+     "w": "buat",
+     "start": 107.515,
+     "end": 107.715
+    },
+    {
+     "w": "apa",
+     "start": 107.715,
+     "end": 108.095
+    },
+    {
+     "w": "dong",
+     "start": 108.095,
+     "end": 108.335
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "start": 111.025,
+   "end": 121.739,
+   "words": [
+    {
+     "w": "dan",
+     "start": 111.025,
+     "end": 111.225
+    },
+    {
+     "w": "pelajaran",
+     "start": 111.225,
+     "end": 111.705
+    },
+    {
+     "w": "paling",
+     "start": 111.705,
+     "end": 112.185
+    },
+    {
+     "w": "penting",
+     "start": 112.185,
+     "end": 112.585
+    },
+    {
+     "w": "dari",
+     "start": 112.585,
+     "end": 112.745
+    },
+    {
+     "w": "semua",
+     "start": 112.745,
+     "end": 113.025
+    },
+    {
+     "w": "ini",
+     "start": 113.025,
+     "end": 113.345
+    },
+    {
+     "w": "adalah",
+     "start": 113.345,
+     "end": 113.665
+    },
+    {
+     "w": "di",
+     "start": 114.285,
+     "end": 114.425
+    },
+    {
+     "w": "negara",
+     "start": 114.425,
+     "end": 114.745
+    },
+    {
+     "w": "ini",
+     "start": 114.745,
+     "end": 115.085
+    },
+    {
+     "w": "kursi",
+     "start": 115.085,
+     "end": 115.725
+    },
+    {
+     "w": "presiden",
+     "start": 115.725,
+     "end": 116.145
+    },
+    {
+     "w": "bisa",
+     "start": 116.145,
+     "end": 116.385
+    },
+    {
+     "w": "kosong",
+     "start": 116.385,
+     "end": 116.905
+    },
+    {
+     "w": "tapi",
+     "start": 117.205,
+     "end": 117.465
+    },
+    {
+     "w": "rebutan",
+     "start": 117.465,
+     "end": 117.785
+    },
+    {
+     "w": "kursinya",
+     "start": 117.785,
+     "end": 118.385
+    },
+    {
+     "w": "nggak",
+     "start": 118.385,
+     "end": 118.845
+    },
+    {
+     "w": "pernah",
+     "start": 118.845,
+     "end": 119.285
+    },
+    {
+     "w": "kosong",
+     "start": 119.285,
+     "end": 119.865
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "start": 122.139,
+   "end": 129.536,
+   "words": [
+    {
+     "w": "gimana",
+     "start": 122.139,
+     "end": 122.459
+    },
+    {
+     "w": "menurut",
+     "start": 122.459,
+     "end": 122.879
+    },
+    {
+     "w": "lo",
+     "start": 122.879,
+     "end": 122.999
+    },
+    {
+     "w": "sistem",
+     "start": 123.439,
+     "end": 123.699
+    },
+    {
+     "w": "cadangan",
+     "start": 123.699,
+     "end": 124.059
+    },
+    {
+     "w": "kayak",
+     "start": 124.059,
+     "end": 124.299
+    },
+    {
+     "w": "gini",
+     "start": 124.299,
+     "end": 124.659
+    },
+    {
+     "w": "aman",
+     "start": 124.659,
+     "end": 125.259
+    },
+    {
+     "w": "apa",
+     "start": 125.259,
+     "end": 125.719
+    },
+    {
+     "w": "malah",
+     "start": 125.719,
+     "end": 125.999
+    },
+    {
+     "w": "ngeri",
+     "start": 125.999,
+     "end": 126.319
+    },
+    {
+     "w": "tulis",
+     "start": 126.319,
+     "end": 126.959
+    },
+    {
+     "w": "di",
+     "start": 126.959,
+     "end": 127.059
+    },
+    {
+     "w": "komentar",
+     "start": 127.059,
+     "end": 127.459
+    }
+   ]
+  }
+ ]
+}
