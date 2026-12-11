@@ -1,0 +1,1374 @@
+{
+ "voice": "andra-elevenlabs",
+ "speed": 1,
+ "total": 116.26,
+ "shots": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 11.18,
+   "words": [
+    {
+     "w": "Di",
+     "start": 0.0,
+     "end": 0.22
+    },
+    {
+     "w": "tahun",
+     "start": 0.22,
+     "end": 0.42
+    },
+    {
+     "w": "1883",
+     "start": 0.42,
+     "end": 2.08
+    },
+    {
+     "w": "ada",
+     "start": 2.72,
+     "end": 3.04
+    },
+    {
+     "w": "gunung",
+     "start": 3.04,
+     "end": 3.48
+    },
+    {
+     "w": "di",
+     "start": 3.48,
+     "end": 3.62
+    },
+    {
+     "w": "Indonesia",
+     "start": 3.62,
+     "end": 4.1
+    },
+    {
+     "w": "yang",
+     "start": 4.1,
+     "end": 4.46
+    },
+    {
+     "w": "meledak",
+     "start": 4.46,
+     "end": 5.04
+    },
+    {
+     "w": "segila-gilanya",
+     "start": 5.58,
+     "end": 5.88
+    },
+    {
+     "w": "sampai",
+     "start": 6.12,
+     "end": 6.7
+    },
+    {
+     "w": "suaranya",
+     "start": 6.7,
+     "end": 7.22
+    },
+    {
+     "w": "kedengeran",
+     "start": 7.22,
+     "end": 7.76
+    },
+    {
+     "w": "dari",
+     "start": 7.76,
+     "end": 8.0
+    },
+    {
+     "w": "jarak",
+     "start": 8.0,
+     "end": 8.36
+    },
+    {
+     "w": "empat",
+     "start": 8.703,
+     "end": 9.003
+    },
+    {
+     "w": "ribu",
+     "start": 9.047,
+     "end": 9.347
+    },
+    {
+     "w": "delapan",
+     "start": 9.39,
+     "end": 9.69
+    },
+    {
+     "w": "ratus",
+     "start": 9.733,
+     "end": 10.033
+    },
+    {
+     "w": "kilometer",
+     "start": 10.077,
+     "end": 10.377
+    },
+    {
+     "w": "jauhnya",
+     "start": 10.42,
+     "end": 11.18
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": 12.78,
+   "end": 17.72,
+   "words": [
+    {
+     "w": "dan",
+     "start": 12.78,
+     "end": 13.02
+    },
+    {
+     "w": "itu",
+     "start": 13.02,
+     "end": 13.44
+    },
+    {
+     "w": "masih",
+     "start": 13.44,
+     "end": 13.8
+    },
+    {
+     "w": "jadi",
+     "start": 13.8,
+     "end": 14.1
+    },
+    {
+     "w": "suara",
+     "start": 14.1,
+     "end": 14.4
+    },
+    {
+     "w": "paling",
+     "start": 14.4,
+     "end": 14.88
+    },
+    {
+     "w": "keras",
+     "start": 14.88,
+     "end": 15.18
+    },
+    {
+     "w": "yang",
+     "start": 15.18,
+     "end": 15.46
+    },
+    {
+     "w": "pernah",
+     "start": 15.46,
+     "end": 15.92
+    },
+    {
+     "w": "tercatat",
+     "start": 15.92,
+     "end": 16.44
+    },
+    {
+     "w": "dalam",
+     "start": 16.44,
+     "end": 16.68
+    },
+    {
+     "w": "sejarah",
+     "start": 16.68,
+     "end": 17.24
+    },
+    {
+     "w": "manusia",
+     "start": 17.24,
+     "end": 17.72
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 18.24,
+   "end": 26.9,
+   "words": [
+    {
+     "w": "dan",
+     "start": 18.24,
+     "end": 18.48
+    },
+    {
+     "w": "yang",
+     "start": 18.48,
+     "end": 18.58
+    },
+    {
+     "w": "bikin",
+     "start": 18.58,
+     "end": 18.86
+    },
+    {
+     "w": "makin",
+     "start": 18.86,
+     "end": 19.12
+    },
+    {
+     "w": "gila",
+     "start": 19.12,
+     "end": 19.5
+    },
+    {
+     "w": "ledakannya",
+     "start": 19.84,
+     "end": 20.28
+    },
+    {
+     "w": "itu",
+     "start": 20.28,
+     "end": 20.54
+    },
+    {
+     "w": "bukan",
+     "start": 20.54,
+     "end": 20.72
+    },
+    {
+     "w": "cuma",
+     "start": 20.72,
+     "end": 20.96
+    },
+    {
+     "w": "suaranya",
+     "start": 20.96,
+     "end": 21.36
+    },
+    {
+     "w": "doang",
+     "start": 21.36,
+     "end": 21.82
+    },
+    {
+     "w": "soalnya",
+     "start": 22.2,
+     "end": 22.72
+    },
+    {
+     "w": "gunung",
+     "start": 23.02,
+     "end": 23.24
+    },
+    {
+     "w": "Krakatau",
+     "start": 23.5,
+     "end": 23.8
+    },
+    {
+     "w": "ini",
+     "start": 23.8,
+     "end": 24.0
+    },
+    {
+     "w": "habis",
+     "start": 24.0,
+     "end": 24.44
+    },
+    {
+     "w": "meledak",
+     "start": 24.44,
+     "end": 24.94
+    },
+    {
+     "w": "langsung",
+     "start": 24.94,
+     "end": 25.34
+    },
+    {
+     "w": "hilang",
+     "start": 25.34,
+     "end": 25.86
+    },
+    {
+     "w": "dua",
+     "start": 25.95,
+     "end": 26.25
+    },
+    {
+     "w": "pertiga",
+     "start": 26.25,
+     "end": 26.42
+    },
+    {
+     "w": "badannya",
+     "start": 26.42,
+     "end": 26.9
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "start": 26.9,
+   "end": 33.9,
+   "words": [
+    {
+     "w": "dan",
+     "start": 26.9,
+     "end": 27.58
+    },
+    {
+     "w": "laut",
+     "start": 27.58,
+     "end": 27.88
+    },
+    {
+     "w": "di",
+     "start": 27.88,
+     "end": 28.1
+    },
+    {
+     "w": "sekitarnya",
+     "start": 28.1,
+     "end": 28.58
+    },
+    {
+     "w": "ketutup",
+     "start": 28.58,
+     "end": 29.18
+    },
+    {
+     "w": "abu",
+     "start": 29.18,
+     "end": 29.62
+    },
+    {
+     "w": "setebal",
+     "start": 29.62,
+     "end": 30.02
+    },
+    {
+     "w": "itu",
+     "start": 30.02,
+     "end": 30.34
+    },
+    {
+     "w": "sampai",
+     "start": 30.34,
+     "end": 31.08
+    },
+    {
+     "w": "kapal-kapal",
+     "start": 31.35,
+     "end": 31.65
+    },
+    {
+     "w": "yang",
+     "start": 31.65,
+     "end": 31.75
+    },
+    {
+     "w": "lewat",
+     "start": 31.75,
+     "end": 32.1
+    },
+    {
+     "w": "dikira",
+     "start": 32.1,
+     "end": 32.58
+    },
+    {
+     "w": "lagi",
+     "start": 32.58,
+     "end": 32.8
+    },
+    {
+     "w": "jalan",
+     "start": 32.8,
+     "end": 33.06
+    },
+    {
+     "w": "di",
+     "start": 33.06,
+     "end": 33.22
+    },
+    {
+     "w": "atas",
+     "start": 33.22,
+     "end": 33.4
+    },
+    {
+     "w": "daratan",
+     "start": 33.4,
+     "end": 33.9
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "start": 34.18,
+   "end": 44.48,
+   "words": [
+    {
+     "w": "dan",
+     "start": 34.18,
+     "end": 34.66
+    },
+    {
+     "w": "gelombang",
+     "start": 34.86,
+     "end": 35.16
+    },
+    {
+     "w": "tsunami",
+     "start": 35.16,
+     "end": 35.48
+    },
+    {
+     "w": "yang",
+     "start": 35.48,
+     "end": 35.72
+    },
+    {
+     "w": "dia",
+     "start": 35.72,
+     "end": 35.84
+    },
+    {
+     "w": "bikin",
+     "start": 35.84,
+     "end": 36.32
+    },
+    {
+     "w": "tingginya",
+     "start": 36.32,
+     "end": 36.88
+    },
+    {
+     "w": "sampai",
+     "start": 36.88,
+     "end": 37.12
+    },
+    {
+     "w": "tiga",
+     "start": 37.31,
+     "end": 37.61
+    },
+    {
+     "w": "puluh",
+     "start": 37.61,
+     "end": 37.8
+    },
+    {
+     "w": "lima",
+     "start": 37.8,
+     "end": 37.99
+    },
+    {
+     "w": "meter",
+     "start": 37.99,
+     "end": 38.54
+    },
+    {
+     "w": "nyapu",
+     "start": 38.82,
+     "end": 39.24
+    },
+    {
+     "w": "pesisir",
+     "start": 39.24,
+     "end": 39.68
+    },
+    {
+     "w": "Jawa",
+     "start": 39.68,
+     "end": 40.04
+    },
+    {
+     "w": "sama",
+     "start": 40.04,
+     "end": 40.26
+    },
+    {
+     "w": "Sumatra",
+     "start": 40.26,
+     "end": 40.76
+    },
+    {
+     "w": "dan",
+     "start": 41.16,
+     "end": 41.44
+    },
+    {
+     "w": "korbannya",
+     "start": 41.44,
+     "end": 42.08
+    },
+    {
+     "w": "lebih",
+     "start": 42.08,
+     "end": 42.56
+    },
+    {
+     "w": "dari",
+     "start": 42.56,
+     "end": 42.9
+    },
+    {
+     "w": "tiga",
+     "start": 43.156,
+     "end": 43.456
+    },
+    {
+     "w": "puluh",
+     "start": 43.456,
+     "end": 43.712
+    },
+    {
+     "w": "enam",
+     "start": 43.712,
+     "end": 43.968
+    },
+    {
+     "w": "ribu",
+     "start": 43.968,
+     "end": 44.224
+    },
+    {
+     "w": "orang",
+     "start": 44.224,
+     "end": 44.48
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "start": 46.62,
+   "end": 57.66,
+   "words": [
+    {
+     "w": "padahal",
+     "start": 46.62,
+     "end": 47.28
+    },
+    {
+     "w": "waktu",
+     "start": 47.28,
+     "end": 47.52
+    },
+    {
+     "w": "itu",
+     "start": 47.52,
+     "end": 47.78
+    },
+    {
+     "w": "belum",
+     "start": 47.78,
+     "end": 47.92
+    },
+    {
+     "w": "ada",
+     "start": 47.92,
+     "end": 48.14
+    },
+    {
+     "w": "internet",
+     "start": 48.14,
+     "end": 48.54
+    },
+    {
+     "w": "belum",
+     "start": 48.94,
+     "end": 49.02
+    },
+    {
+     "w": "ada",
+     "start": 49.02,
+     "end": 49.24
+    },
+    {
+     "w": "televisi",
+     "start": 49.24,
+     "end": 49.9
+    },
+    {
+     "w": "tapi",
+     "start": 50.26,
+     "end": 50.7
+    },
+    {
+     "w": "kabar",
+     "start": 50.7,
+     "end": 51.18
+    },
+    {
+     "w": "letusannya",
+     "start": 51.18,
+     "end": 51.72
+    },
+    {
+     "w": "nyebar",
+     "start": 51.72,
+     "end": 52.16
+    },
+    {
+     "w": "ke",
+     "start": 52.16,
+     "end": 52.32
+    },
+    {
+     "w": "seluruh",
+     "start": 52.32,
+     "end": 52.66
+    },
+    {
+     "w": "dunia",
+     "start": 52.66,
+     "end": 53.04
+    },
+    {
+     "w": "cuma",
+     "start": 53.04,
+     "end": 53.28
+    },
+    {
+     "w": "dalam",
+     "start": 53.28,
+     "end": 53.52
+    },
+    {
+     "w": "hitungan",
+     "start": 53.52,
+     "end": 53.94
+    },
+    {
+     "w": "jam",
+     "start": 53.94,
+     "end": 54.26
+    },
+    {
+     "w": "gara-gara",
+     "start": 54.71,
+     "end": 55.01
+    },
+    {
+     "w": "kabel",
+     "start": 55.16,
+     "end": 55.48
+    },
+    {
+     "w": "telegraf",
+     "start": 55.71,
+     "end": 56.01
+    },
+    {
+     "w": "bawah",
+     "start": 56.01,
+     "end": 56.26
+    },
+    {
+     "w": "laut",
+     "start": 56.26,
+     "end": 56.5
+    },
+    {
+     "w": "yang",
+     "start": 56.5,
+     "end": 56.74
+    },
+    {
+     "w": "baru",
+     "start": 56.74,
+     "end": 57.1
+    },
+    {
+     "w": "dipasang",
+     "start": 57.1,
+     "end": 57.66
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "start": 58.12,
+   "end": 70.02,
+   "words": [
+    {
+     "w": "dan",
+     "start": 58.12,
+     "end": 58.38
+    },
+    {
+     "w": "yang",
+     "start": 58.38,
+     "end": 58.5
+    },
+    {
+     "w": "paling",
+     "start": 58.5,
+     "end": 58.7
+    },
+    {
+     "w": "serem",
+     "start": 58.7,
+     "end": 59.06
+    },
+    {
+     "w": "abunya",
+     "start": 59.46,
+     "end": 59.8
+    },
+    {
+     "w": "naik",
+     "start": 59.8,
+     "end": 60.28
+    },
+    {
+     "w": "sampai",
+     "start": 60.28,
+     "end": 60.54
+    },
+    {
+     "w": "ke",
+     "start": 60.54,
+     "end": 60.72
+    },
+    {
+     "w": "langit",
+     "start": 60.72,
+     "end": 60.92
+    },
+    {
+     "w": "atas",
+     "start": 60.92,
+     "end": 61.4
+    },
+    {
+     "w": "terus",
+     "start": 61.4,
+     "end": 61.64
+    },
+    {
+     "w": "muterin",
+     "start": 61.64,
+     "end": 62.12
+    },
+    {
+     "w": "bumi",
+     "start": 62.12,
+     "end": 62.64
+    },
+    {
+     "w": "berbulan-bulan",
+     "start": 63.23,
+     "end": 63.53
+    },
+    {
+     "w": "sampai",
+     "start": 63.82,
+     "end": 64.4
+    },
+    {
+     "w": "matahari",
+     "start": 64.4,
+     "end": 64.9
+    },
+    {
+     "w": "terbenam",
+     "start": 64.9,
+     "end": 65.48
+    },
+    {
+     "w": "di",
+     "start": 65.84,
+     "end": 66.06
+    },
+    {
+     "w": "seluruh",
+     "start": 66.06,
+     "end": 66.52
+    },
+    {
+     "w": "dunia",
+     "start": 66.52,
+     "end": 66.92
+    },
+    {
+     "w": "berubah",
+     "start": 66.92,
+     "end": 67.38
+    },
+    {
+     "w": "jadi",
+     "start": 67.38,
+     "end": 67.58
+    },
+    {
+     "w": "merah",
+     "start": 67.58,
+     "end": 68.1
+    },
+    {
+     "w": "darah",
+     "start": 68.1,
+     "end": 68.5
+    },
+    {
+     "w": "selama",
+     "start": 68.5,
+     "end": 68.88
+    },
+    {
+     "w": "hampir",
+     "start": 68.88,
+     "end": 69.44
+    },
+    {
+     "w": "dua",
+     "start": 69.54,
+     "end": 69.84
+    },
+    {
+     "w": "tahun",
+     "start": 69.84,
+     "end": 70.02
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "start": 70.38,
+   "end": 73.62,
+   "words": [
+    {
+     "w": "dan",
+     "start": 70.38,
+     "end": 70.64
+    },
+    {
+     "w": "suhu",
+     "start": 70.64,
+     "end": 70.86
+    },
+    {
+     "w": "bumi",
+     "start": 70.86,
+     "end": 71.3
+    },
+    {
+     "w": "turun",
+     "start": 71.3,
+     "end": 71.82
+    },
+    {
+     "w": "sampai",
+     "start": 71.82,
+     "end": 72.1
+    },
+    {
+     "w": "lebih",
+     "start": 72.1,
+     "end": 72.56
+    },
+    {
+     "w": "dari",
+     "start": 72.56,
+     "end": 72.8
+    },
+    {
+     "w": "satu",
+     "start": 72.93,
+     "end": 73.23
+    },
+    {
+     "w": "derajat",
+     "start": 73.23,
+     "end": 73.62
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "start": 74.04,
+   "end": 87.72,
+   "words": [
+    {
+     "w": "dan",
+     "start": 74.04,
+     "end": 74.3
+    },
+    {
+     "w": "anehnya",
+     "start": 74.3,
+     "end": 74.86
+    },
+    {
+     "w": "langit",
+     "start": 75.3,
+     "end": 75.52
+    },
+    {
+     "w": "merah",
+     "start": 75.52,
+     "end": 75.82
+    },
+    {
+     "w": "itu",
+     "start": 75.82,
+     "end": 76.14
+    },
+    {
+     "w": "malah",
+     "start": 76.14,
+     "end": 76.54
+    },
+    {
+     "w": "diabadiin",
+     "start": 76.54,
+     "end": 77.3
+    },
+    {
+     "w": "sama",
+     "start": 77.3,
+     "end": 77.52
+    },
+    {
+     "w": "pelukis",
+     "start": 77.52,
+     "end": 77.98
+    },
+    {
+     "w": "Norwegia",
+     "start": 77.98,
+     "end": 78.56
+    },
+    {
+     "w": "Edvard",
+     "start": 78.56,
+     "end": 79.08
+    },
+    {
+     "w": "Munch",
+     "start": 79.08,
+     "end": 79.5
+    },
+    {
+     "w": "di",
+     "start": 79.5,
+     "end": 79.78
+    },
+    {
+     "w": "lukisan",
+     "start": 79.78,
+     "end": 80.1
+    },
+    {
+     "w": "terkenalnya",
+     "start": 80.1,
+     "end": 80.8
+    },
+    {
+     "w": "The",
+     "start": 80.8,
+     "end": 81.1
+    },
+    {
+     "w": "Scream",
+     "start": 81.1,
+     "end": 81.48
+    },
+    {
+     "w": "jadi",
+     "start": 82.04,
+     "end": 82.44
+    },
+    {
+     "w": "jeritan",
+     "start": 82.78,
+     "end": 83.14
+    },
+    {
+     "w": "di",
+     "start": 83.14,
+     "end": 83.32
+    },
+    {
+     "w": "lukisan",
+     "start": 83.32,
+     "end": 83.64
+    },
+    {
+     "w": "itu",
+     "start": 83.64,
+     "end": 84.02
+    },
+    {
+     "w": "katanya",
+     "start": 84.02,
+     "end": 84.78
+    },
+    {
+     "w": "terinspirasi",
+     "start": 84.78,
+     "end": 85.66
+    },
+    {
+     "w": "langit",
+     "start": 85.66,
+     "end": 85.98
+    },
+    {
+     "w": "merah",
+     "start": 85.98,
+     "end": 86.38
+    },
+    {
+     "w": "gara-gara",
+     "start": 86.9,
+     "end": 87.2
+    },
+    {
+     "w": "Krakatau",
+     "start": 87.42,
+     "end": 87.72
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "start": 89.14,
+   "end": 99.46,
+   "words": [
+    {
+     "w": "dan",
+     "start": 89.14,
+     "end": 89.4
+    },
+    {
+     "w": "sampai",
+     "start": 89.4,
+     "end": 89.64
+    },
+    {
+     "w": "hari",
+     "start": 89.64,
+     "end": 89.86
+    },
+    {
+     "w": "ini",
+     "start": 89.86,
+     "end": 90.16
+    },
+    {
+     "w": "anak",
+     "start": 90.16,
+     "end": 90.68
+    },
+    {
+     "w": "Krakatau",
+     "start": 91.0,
+     "end": 91.3
+    },
+    {
+     "w": "masih",
+     "start": 91.32,
+     "end": 91.52
+    },
+    {
+     "w": "tumbuh",
+     "start": 91.52,
+     "end": 92.06
+    },
+    {
+     "w": "dari",
+     "start": 92.06,
+     "end": 92.28
+    },
+    {
+     "w": "laut",
+     "start": 92.28,
+     "end": 92.56
+    },
+    {
+     "w": "tempat",
+     "start": 92.56,
+     "end": 93.0
+    },
+    {
+     "w": "bapaknya",
+     "start": 93.0,
+     "end": 93.4
+    },
+    {
+     "w": "meledak",
+     "start": 93.4,
+     "end": 93.96
+    },
+    {
+     "w": "dan",
+     "start": 94.06,
+     "end": 94.42
+    },
+    {
+     "w": "para",
+     "start": 94.42,
+     "end": 94.62
+    },
+    {
+     "w": "ilmuwan",
+     "start": 94.62,
+     "end": 95.18
+    },
+    {
+     "w": "masih",
+     "start": 95.18,
+     "end": 95.5
+    },
+    {
+     "w": "mantau",
+     "start": 95.5,
+     "end": 96.04
+    },
+    {
+     "w": "dia",
+     "start": 96.04,
+     "end": 96.22
+    },
+    {
+     "w": "tiap",
+     "start": 96.22,
+     "end": 96.46
+    },
+    {
+     "w": "hari",
+     "start": 96.46,
+     "end": 96.74
+    },
+    {
+     "w": "karena",
+     "start": 96.74,
+     "end": 97.3
+    },
+    {
+     "w": "dia",
+     "start": 97.3,
+     "end": 97.68
+    },
+    {
+     "w": "bisa",
+     "start": 97.68,
+     "end": 98.08
+    },
+    {
+     "w": "meledak",
+     "start": 98.08,
+     "end": 98.52
+    },
+    {
+     "w": "lagi",
+     "start": 98.52,
+     "end": 98.88
+    },
+    {
+     "w": "kapan",
+     "start": 98.88,
+     "end": 99.14
+    },
+    {
+     "w": "aja",
+     "start": 99.14,
+     "end": 99.46
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "start": 101.06,
+   "end": 116.26,
+   "words": [
+    {
+     "w": "dan",
+     "start": 101.06,
+     "end": 101.28
+    },
+    {
+     "w": "kalau",
+     "start": 101.28,
+     "end": 101.54
+    },
+    {
+     "w": "lo",
+     "start": 101.54,
+     "end": 101.7
+    },
+    {
+     "w": "kira",
+     "start": 101.7,
+     "end": 102.0
+    },
+    {
+     "w": "gunung",
+     "start": 102.0,
+     "end": 102.36
+    },
+    {
+     "w": "meletus",
+     "start": 102.36,
+     "end": 102.68
+    },
+    {
+     "w": "itu",
+     "start": 102.68,
+     "end": 102.96
+    },
+    {
+     "w": "cuma",
+     "start": 102.96,
+     "end": 103.2
+    },
+    {
+     "w": "urusan",
+     "start": 103.2,
+     "end": 103.56
+    },
+    {
+     "w": "warga",
+     "start": 103.56,
+     "end": 103.9
+    },
+    {
+     "w": "sekitar",
+     "start": 103.9,
+     "end": 104.4
+    },
+    {
+     "w": "inget",
+     "start": 104.84,
+     "end": 105.28
+    },
+    {
+     "w": "Krakatau",
+     "start": 105.92,
+     "end": 106.22
+    },
+    {
+     "w": "soalnya",
+     "start": 106.56,
+     "end": 107.06
+    },
+    {
+     "w": "satu",
+     "start": 107.06,
+     "end": 107.54
+    },
+    {
+     "w": "gunung",
+     "start": 107.54,
+     "end": 107.98
+    },
+    {
+     "w": "di",
+     "start": 107.98,
+     "end": 108.14
+    },
+    {
+     "w": "Indonesia",
+     "start": 108.14,
+     "end": 108.52
+    },
+    {
+     "w": "ini",
+     "start": 108.52,
+     "end": 108.88
+    },
+    {
+     "w": "pernah",
+     "start": 108.88,
+     "end": 109.42
+    },
+    {
+     "w": "ngubah",
+     "start": 109.65,
+     "end": 109.95
+    },
+    {
+     "w": "langit",
+     "start": 109.95,
+     "end": 110.3
+    },
+    {
+     "w": "seluruh",
+     "start": 110.3,
+     "end": 110.66
+    },
+    {
+     "w": "dunia",
+     "start": 110.66,
+     "end": 111.06
+    },
+    {
+     "w": "lo",
+     "start": 111.58,
+     "end": 111.76
+    },
+    {
+     "w": "setuju",
+     "start": 111.76,
+     "end": 112.04
+    },
+    {
+     "w": "nggak",
+     "start": 112.15,
+     "end": 112.45
+    },
+    {
+     "w": "kalau",
+     "start": 112.45,
+     "end": 112.64
+    },
+    {
+     "w": "ini",
+     "start": 112.64,
+     "end": 112.98
+    },
+    {
+     "w": "letusan",
+     "start": 112.98,
+     "end": 113.4
+    },
+    {
+     "w": "paling",
+     "start": 113.4,
+     "end": 113.94
+    },
+    {
+     "w": "ngeri",
+     "start": 113.94,
+     "end": 114.28
+    },
+    {
+     "w": "sepanjang",
+     "start": 114.28,
+     "end": 114.7
+    },
+    {
+     "w": "sejarah",
+     "start": 114.7,
+     "end": 115.22
+    },
+    {
+     "w": "tulis",
+     "start": 115.54,
+     "end": 115.8
+    },
+    {
+     "w": "di",
+     "start": 115.8,
+     "end": 115.92
+    },
+    {
+     "w": "komentar",
+     "start": 115.92,
+     "end": 116.26
+    }
+   ]
+  }
+ ]
+}
