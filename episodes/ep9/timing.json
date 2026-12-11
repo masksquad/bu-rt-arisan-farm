@@ -1,0 +1,805 @@
+{
+ "total": 61.05,
+ "gaps": [
+  {
+   "at_raw": 14.95,
+   "at": 14.95,
+   "dur": 0.85,
+   "label": "heboh"
+  },
+  {
+   "at_raw": 25.16,
+   "at": 26.01,
+   "dur": 0.95,
+   "label": "geruduk"
+  },
+  {
+   "at_raw": 31.8,
+   "at": 33.6,
+   "dur": 0.85,
+   "label": "kwitansi"
+  },
+  {
+   "at_raw": 48.9,
+   "at": 51.55,
+   "dur": 0.85,
+   "label": "nangis"
+  }
+ ],
+ "shots": [
+  {
+   "id": 1,
+   "start": 0.0,
+   "end": 4.38,
+   "words": [
+    {
+     "w": "Di",
+     "start": 0.0,
+     "end": 0.2
+    },
+    {
+     "w": "kampung",
+     "start": 0.2,
+     "end": 0.5
+    },
+    {
+     "w": "kami,",
+     "start": 0.5,
+     "end": 0.94
+    },
+    {
+     "w": "Bu",
+     "start": 1.36,
+     "end": 1.46
+    },
+    {
+     "w": "RT",
+     "start": 1.46,
+     "end": 1.82
+    },
+    {
+     "w": "dituduh",
+     "start": 1.82,
+     "end": 2.36
+    },
+    {
+     "w": "korupsi",
+     "start": 2.36,
+     "end": 2.86
+    },
+    {
+     "w": "uang",
+     "start": 2.86,
+     "end": 3.08
+    },
+    {
+     "w": "arisan",
+     "start": 3.08,
+     "end": 3.44
+    },
+    {
+     "w": "lima",
+     "start": 3.44,
+     "end": 3.82
+    },
+    {
+     "w": "juta.",
+     "start": 3.82,
+     "end": 4.38
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "start": 4.92,
+   "end": 10.6,
+   "words": [
+    {
+     "w": "Ceritanya",
+     "start": 4.92,
+     "end": 5.54
+    },
+    {
+     "w": "bulan",
+     "start": 5.54,
+     "end": 6.04
+    },
+    {
+     "w": "ini",
+     "start": 6.04,
+     "end": 6.32
+    },
+    {
+     "w": "yang",
+     "start": 6.32,
+     "end": 6.5
+    },
+    {
+     "w": "dapat",
+     "start": 6.5,
+     "end": 6.72
+    },
+    {
+     "w": "arisan",
+     "start": 6.72,
+     "end": 7.22
+    },
+    {
+     "w": "Bu",
+     "start": 7.22,
+     "end": 7.46
+    },
+    {
+     "w": "Sari,",
+     "start": 7.46,
+     "end": 7.92
+    },
+    {
+     "w": "tapi",
+     "start": 8.36,
+     "end": 8.8
+    },
+    {
+     "w": "pas",
+     "start": 8.8,
+     "end": 9.08
+    },
+    {
+     "w": "hari",
+     "start": 9.08,
+     "end": 9.32
+    },
+    {
+     "w": "H",
+     "start": 9.32,
+     "end": 9.58
+    },
+    {
+     "w": "uangnya",
+     "start": 9.76,
+     "end": 10.1
+    },
+    {
+     "w": "nggak",
+     "start": 10.1,
+     "end": 10.26
+    },
+    {
+     "w": "ada.",
+     "start": 10.26,
+     "end": 10.6
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "start": 11.18,
+   "end": 14.68,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 11.18,
+     "end": 11.36
+    },
+    {
+     "w": "RT",
+     "start": 11.36,
+     "end": 11.64
+    },
+    {
+     "w": "cuma",
+     "start": 11.64,
+     "end": 11.88
+    },
+    {
+     "w": "bilang",
+     "start": 11.88,
+     "end": 12.2
+    },
+    {
+     "w": "sabar,",
+     "start": 12.46,
+     "end": 12.98
+    },
+    {
+     "w": "minggu",
+     "start": 13.34,
+     "end": 13.46
+    },
+    {
+     "w": "depan",
+     "start": 13.46,
+     "end": 13.82
+    },
+    {
+     "w": "pasti",
+     "start": 13.82,
+     "end": 14.28
+    },
+    {
+     "w": "cair.",
+     "start": 14.28,
+     "end": 14.68
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "start": 16.09,
+   "end": 21.13,
+   "words": [
+    {
+     "w": "Ibu-ibu",
+     "start": 16.09,
+     "end": 16.55
+    },
+    {
+     "w": "langsung",
+     "start": 16.55,
+     "end": 17.03
+    },
+    {
+     "w": "heboh,",
+     "start": 17.03,
+     "end": 17.63
+    },
+    {
+     "w": "apalagi",
+     "start": 17.93,
+     "end": 18.43
+    },
+    {
+     "w": "besoknya",
+     "start": 18.43,
+     "end": 19.01
+    },
+    {
+     "w": "di",
+     "start": 19.01,
+     "end": 19.17
+    },
+    {
+     "w": "rumah",
+     "start": 19.17,
+     "end": 19.33
+    },
+    {
+     "w": "Bu",
+     "start": 19.33,
+     "end": 19.55
+    },
+    {
+     "w": "RT",
+     "start": 19.55,
+     "end": 19.85
+    },
+    {
+     "w": "nongol",
+     "start": 19.85,
+     "end": 20.45
+    },
+    {
+     "w": "kulkas",
+     "start": 20.45,
+     "end": 20.81
+    },
+    {
+     "w": "baru.",
+     "start": 20.81,
+     "end": 21.13
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "start": 21.69,
+   "end": 26.96,
+   "words": [
+    {
+     "w": "Yang",
+     "start": 21.69,
+     "end": 21.83
+    },
+    {
+     "w": "paling",
+     "start": 21.83,
+     "end": 22.05
+    },
+    {
+     "w": "keras",
+     "start": 22.05,
+     "end": 22.35
+    },
+    {
+     "w": "nuduh",
+     "start": 22.35,
+     "end": 22.79
+    },
+    {
+     "w": "Bu",
+     "start": 22.79,
+     "end": 22.99
+    },
+    {
+     "w": "Wati,",
+     "start": 22.99,
+     "end": 23.27
+    },
+    {
+     "w": "tiap",
+     "start": 23.71,
+     "end": 23.95
+    },
+    {
+     "w": "hari",
+     "start": 23.95,
+     "end": 24.37
+    },
+    {
+     "w": "dia",
+     "start": 24.37,
+     "end": 24.61
+    },
+    {
+     "w": "ngomporin",
+     "start": 24.61,
+     "end": 25.09
+    },
+    {
+     "w": "ibu-ibu",
+     "start": 25.09,
+     "end": 25.3
+    },
+    {
+     "w": "di",
+     "start": 25.3,
+     "end": 25.51
+    },
+    {
+     "w": "warung.",
+     "start": 25.51,
+     "end": 26.96
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "start": 26.96,
+   "end": 31.72,
+   "words": [
+    {
+     "w": "Malamnya",
+     "start": 26.96,
+     "end": 28.12
+    },
+    {
+     "w": "mereka",
+     "start": 28.3,
+     "end": 28.5
+    },
+    {
+     "w": "geruduk",
+     "start": 28.5,
+     "end": 29.16
+    },
+    {
+     "w": "rumah",
+     "start": 29.16,
+     "end": 29.36
+    },
+    {
+     "w": "Bu",
+     "start": 29.36,
+     "end": 29.6
+    },
+    {
+     "w": "RT",
+     "start": 29.6,
+     "end": 29.8
+    },
+    {
+     "w": "rame-rame",
+     "start": 29.8,
+     "end": 30.46
+    },
+    {
+     "w": "minta",
+     "start": 30.46,
+     "end": 31.02
+    },
+    {
+     "w": "uangnya",
+     "start": 31.02,
+     "end": 31.4
+    },
+    {
+     "w": "balik.",
+     "start": 31.4,
+     "end": 31.72
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "start": 32.14,
+   "end": 36.69,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 32.14,
+     "end": 32.42
+    },
+    {
+     "w": "RT",
+     "start": 32.42,
+     "end": 32.7
+    },
+    {
+     "w": "diam",
+     "start": 32.7,
+     "end": 33.08
+    },
+    {
+     "w": "aja,",
+     "start": 33.08,
+     "end": 33.42
+    },
+    {
+     "w": "lalu",
+     "start": 34.65,
+     "end": 35.09
+    },
+    {
+     "w": "ngeluarin",
+     "start": 35.09,
+     "end": 35.55
+    },
+    {
+     "w": "kwitansi",
+     "start": 35.55,
+     "end": 36.05
+    },
+    {
+     "w": "rumah",
+     "start": 36.05,
+     "end": 36.23
+    },
+    {
+     "w": "sakit.",
+     "start": 36.23,
+     "end": 36.69
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "start": 37.17,
+   "end": 44.53,
+   "words": [
+    {
+     "w": "Ternyata",
+     "start": 37.17,
+     "end": 37.83
+    },
+    {
+     "w": "minggu",
+     "start": 38.21,
+     "end": 38.37
+    },
+    {
+     "w": "lalu",
+     "start": 38.37,
+     "end": 38.77
+    },
+    {
+     "w": "anaknya",
+     "start": 38.77,
+     "end": 39.27
+    },
+    {
+     "w": "Bu",
+     "start": 39.27,
+     "end": 39.45
+    },
+    {
+     "w": "Wati",
+     "start": 39.45,
+     "end": 39.65
+    },
+    {
+     "w": "kecelakaan",
+     "start": 39.65,
+     "end": 40.51
+    },
+    {
+     "w": "dan",
+     "start": 40.51,
+     "end": 40.69
+    },
+    {
+     "w": "harus",
+     "start": 40.69,
+     "end": 41.09
+    },
+    {
+     "w": "operasi,",
+     "start": 41.09,
+     "end": 41.67
+    },
+    {
+     "w": "tapi",
+     "start": 42.09,
+     "end": 42.53
+    },
+    {
+     "w": "Bu",
+     "start": 42.53,
+     "end": 42.81
+    },
+    {
+     "w": "Wati",
+     "start": 42.81,
+     "end": 43.03
+    },
+    {
+     "w": "nggak",
+     "start": 43.03,
+     "end": 43.21
+    },
+    {
+     "w": "punya",
+     "start": 43.21,
+     "end": 43.45
+    },
+    {
+     "w": "uang",
+     "start": 43.45,
+     "end": 43.77
+    },
+    {
+     "w": "sepeser",
+     "start": 43.77,
+     "end": 44.27
+    },
+    {
+     "w": "pun.",
+     "start": 44.27,
+     "end": 44.53
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "start": 45.15,
+   "end": 48.05,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 45.15,
+     "end": 45.37
+    },
+    {
+     "w": "RT",
+     "start": 45.37,
+     "end": 45.63
+    },
+    {
+     "w": "pakai",
+     "start": 45.63,
+     "end": 45.87
+    },
+    {
+     "w": "uang",
+     "start": 45.87,
+     "end": 46.15
+    },
+    {
+     "w": "arisan",
+     "start": 46.15,
+     "end": 46.59
+    },
+    {
+     "w": "buat",
+     "start": 46.59,
+     "end": 46.89
+    },
+    {
+     "w": "deposit",
+     "start": 46.89,
+     "end": 47.37
+    },
+    {
+     "w": "rumah",
+     "start": 47.37,
+     "end": 47.55
+    },
+    {
+     "w": "sakit,",
+     "start": 47.55,
+     "end": 48.05
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "start": 48.33,
+   "end": 51.31,
+   "words": [
+    {
+     "w": "dan",
+     "start": 48.33,
+     "end": 48.55
+    },
+    {
+     "w": "kulkas",
+     "start": 48.55,
+     "end": 48.89
+    },
+    {
+     "w": "baru",
+     "start": 48.89,
+     "end": 49.09
+    },
+    {
+     "w": "itu",
+     "start": 49.09,
+     "end": 49.47
+    },
+    {
+     "w": "punya",
+     "start": 49.47,
+     "end": 49.89
+    },
+    {
+     "w": "anaknya",
+     "start": 49.89,
+     "end": 50.49
+    },
+    {
+     "w": "yang",
+     "start": 50.49,
+     "end": 50.63
+    },
+    {
+     "w": "baru",
+     "start": 50.63,
+     "end": 50.81
+    },
+    {
+     "w": "gajian.",
+     "start": 50.81,
+     "end": 51.31
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "start": 52.62,
+   "end": 55.22,
+   "words": [
+    {
+     "w": "Bu",
+     "start": 52.62,
+     "end": 52.96
+    },
+    {
+     "w": "Wati",
+     "start": 52.96,
+     "end": 53.16
+    },
+    {
+     "w": "langsung",
+     "start": 53.16,
+     "end": 53.54
+    },
+    {
+     "w": "nangis",
+     "start": 53.54,
+     "end": 54.1
+    },
+    {
+     "w": "dan",
+     "start": 54.1,
+     "end": 54.36
+    },
+    {
+     "w": "meluk",
+     "start": 54.36,
+     "end": 54.74
+    },
+    {
+     "w": "Bu",
+     "start": 54.74,
+     "end": 54.94
+    },
+    {
+     "w": "RT.",
+     "start": 54.94,
+     "end": 55.22
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "start": 55.84,
+   "end": 60.9,
+   "words": [
+    {
+     "w": "Sejak",
+     "start": 55.84,
+     "end": 56.2
+    },
+    {
+     "w": "hari",
+     "start": 56.2,
+     "end": 56.4
+    },
+    {
+     "w": "itu,",
+     "start": 56.4,
+     "end": 56.74
+    },
+    {
+     "w": "arisan",
+     "start": 57.14,
+     "end": 57.4
+    },
+    {
+     "w": "tetap",
+     "start": 57.4,
+     "end": 57.76
+    },
+    {
+     "w": "jalan,",
+     "start": 57.76,
+     "end": 58.1
+    },
+    {
+     "w": "dan",
+     "start": 58.1,
+     "end": 58.72
+    },
+    {
+     "w": "nggak",
+     "start": 58.72,
+     "end": 58.92
+    },
+    {
+     "w": "ada",
+     "start": 58.92,
+     "end": 59.18
+    },
+    {
+     "w": "lagi",
+     "start": 59.18,
+     "end": 59.62
+    },
+    {
+     "w": "yang",
+     "start": 59.62,
+     "end": 59.84
+    },
+    {
+     "w": "berani",
+     "start": 59.84,
+     "end": 60.16
+    },
+    {
+     "w": "nuduh",
+     "start": 60.16,
+     "end": 60.52
+    },
+    {
+     "w": "Bu",
+     "start": 60.52,
+     "end": 60.6
+    },
+    {
+     "w": "RT.",
+     "start": 60.6,
+     "end": 60.9
+    }
+   ]
+  }
+ ]
+}
